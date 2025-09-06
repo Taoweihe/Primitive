@@ -1,0 +1,23 @@
+lc_dir = "E:/coding/lc-IPC/ext/LuisaCompute/"
+lc_options = {
+    dx_backend = false,
+    enable_api = true,
+    enable_osl = false,
+    enable_ir = false,
+    enable_custom_malloc = false,
+    enable_gui = true,
+    enable_dsl = true,
+    cpu_backend = false,
+    enable_tests = false,
+    lc_backend_lto = false,
+    cuda_ext_lcub = false,
+    sdk_dir = "",
+    dx_cuda_interop = false,
+    external_marl = false,
+    metal_backend = false,
+    enable_mimalloc = true,
+    vk_support = true,
+    cuda_backend = true,
+    lc_xrepo_dir = "E:/coding/lc-IPC/ext/LuisaCompute/",
+    enable_clangcxx = false,
+}
